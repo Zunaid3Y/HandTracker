@@ -1,0 +1,11 @@
+# Core packages for this project. Split by Python version to avoid resolver conflicts.
+
+# Python 3.13+ (MediaPipe not available)
+numpy==2.2.6; python_version >= "3.13"
+opencv-python==4.12.0.88; python_version >= "3.13"
+
+# Python <3.13 (MediaPipe compatible)
+mediapipe==0.10.21; python_version < "3.13"
+numpy<2; python_version < "3.13"
+opencv-python==4.10.0.84; python_version < "3.13"
+opencv-contrib-python==4.10.0.84; python_version < "3.13"
