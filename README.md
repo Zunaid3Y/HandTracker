@@ -44,8 +44,4 @@ Iron Man–style hand-tracking HUD that reacts to your gestures in real time: op
 - Blank window or “Could not open webcam.”: ensure another app isn’t using the camera and the correct device is index `0`.
 - Low FPS: reduce overlay complexity (fewer circles/lines) or lower camera resolution in `cv2.VideoCapture`.
 
-## Interview-friendly talking points
-- Why the heuristic: fast, zero-ML classification keeps latency low; easy to explain and tweak live.
-- Visual system: gesture-driven themes make the demo immediately show “state,” not just detection lines.
-- Extensibility: swap in a proper gesture model, add multi-hand support (`max_hands`), or stream frames to a web UI.
-- Demo script: “Here’s my hand → pinch for lock-on → fist to boost power → open to return to cruise mode.”
+
